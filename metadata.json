@@ -1,0 +1,6 @@
+{
+  "name": "Deleted Message Viewer",
+  "description": "Privacy-focused Android app that captures and saves incoming WhatsApp notification previews strictly on your device using Android Notification Listener Access and Room Database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

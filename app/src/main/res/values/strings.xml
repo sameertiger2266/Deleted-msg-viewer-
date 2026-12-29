@@ -1,0 +1,133 @@
+<resources>
+    <string name="app_name">Deleted Message Viewer</string>
+    <string name="app_subtitle">Your saved notification history.</string>
+    <string name="notification_listener_label">Deleted Message Viewer</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_setup">Access</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common -->
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_delete">Delete message</string>
+    <string name="cd_clear_all">Clear all history</string>
+    <string name="cd_copy">Copy message</string>
+    <string name="cd_search">Search messages</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_refresh">Refresh permission status</string>
+    <string name="cd_app_logo">Deleted Message Viewer logo</string>
+    <string name="cd_empty_vault">Empty saved message vault</string>
+    <string name="cd_privacy_shield">On-device privacy shield illustration</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_clear_all">Clear All</string>
+    <string name="action_refresh">Refresh Status</string>
+    <string name="action_open_settings">Open Settings</string>
+    <string name="action_enable_access">Enable Notification Access</string>
+    <string name="action_view_history">View History</string>
+    <string name="action_permission_setup">Permission Setup</string>
+    <string name="action_copy_text">Copy Message</string>
+    <string name="action_copied">Message copied to clipboard</string>
+
+    <!-- Status -->
+    <string name="status_access_enabled">Notification Access Enabled</string>
+    <string name="status_access_disabled">Notification Access Disabled</string>
+    <string name="status_service_connected">Service Connected</string>
+    <string name="status_service_disconnected">Service Disconnected</string>
+    <string name="status_service_standby">Waiting for Permission</string>
+    <string name="status_monitoring_active">WhatsApp Monitoring Active</string>
+    <string name="status_monitoring_paused">Monitoring Paused</string>
+    <string name="status_monitoring_blocked">Monitoring Inactive</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_total_saved">Saved Messages</string>
+    <string name="dashboard_cap_hint">Local limit: 1,000</string>
+    <string name="dashboard_active_apps">Monitored Apps</string>
+    <string name="dashboard_latest_title">Latest Captured Notification</string>
+    <string name="dashboard_latest_empty">No WhatsApp notifications captured yet. When a new message arrives while access is enabled, it will appear here.</string>
+    <string name="dashboard_quick_actions">Quick Actions</string>
+    <string name="dashboard_history_desc">Browse, search, and manage saved history</string>
+    <string name="dashboard_setup_desc">Grant access and check troubleshooting tips</string>
+    <string name="dashboard_privacy_title">Private &amp; Local Only</string>
+    <string name="dashboard_privacy_body">Saved notifications stay strictly on this device with no cloud servers, no Firebase, and no internet permission. Android does not expose a guaranteed Delete for Everyone event, so entries are shown as previously captured notifications.</string>
+    <string name="dashboard_action_needed_title">Enable Notification Access to Begin</string>
+    <string name="dashboard_action_needed_body">Deleted Message Viewer reads incoming WhatsApp notification previews via Android system access. Messages sent before access is enabled cannot be recovered.</string>
+
+    <!-- History -->
+    <string name="history_title">Message History</string>
+    <string name="history_search_hint">Search sender or message…</string>
+    <string name="history_filter_all">All</string>
+    <string name="history_filter_whatsapp">WhatsApp</string>
+    <string name="history_filter_business">WA Business</string>
+    <string name="history_empty_title">No Saved Notifications Yet</string>
+    <string name="history_empty_body">Incoming WhatsApp message previews will automatically be stored here once Notification Access is enabled.</string>
+    <string name="history_search_empty_title">No Matching Messages</string>
+    <string name="history_search_empty_body">Try searching a different sender name or keyword, or clear the active filter.</string>
+    <string name="history_notice_captured">Previously captured notification</string>
+    <string name="history_clear_dialog_title">Clear all saved history?</string>
+    <string name="history_clear_dialog_body">This permanently deletes all saved WhatsApp notification records from this device. This action cannot be undone.</string>
+    <string name="history_delete_dialog_title">Delete this message?</string>
+    <string name="history_delete_dialog_body">Remove this captured notification record from local storage?</string>
+
+    <!-- Detail -->
+    <string name="detail_title">Message Details</string>
+    <string name="detail_label_sender">Sender</string>
+    <string name="detail_label_conversation">Conversation</string>
+    <string name="detail_label_app">Source App</string>
+    <string name="detail_label_package">Package</string>
+    <string name="detail_label_notified_at">Notification Time</string>
+    <string name="detail_label_captured_at">Captured Locally</string>
+    <string name="detail_label_category">Category</string>
+    <string name="detail_label_key">Notification Key</string>
+    <string name="detail_limitation_note">This entry is a previously captured Android notification preview. Because Android does not provide a guaranteed Delete for Everyone signal, Deleted Message Viewer preserves captured content without falsely claiming deletion status.</string>
+    <string name="detail_not_found">This message record is no longer available.</string>
+
+    <!-- Permission Setup -->
+    <string name="setup_title">Permission Setup</string>
+    <string name="setup_privacy_heading">Why Notification Access is Required</string>
+    <string name="setup_privacy_body">Android only allows apps to read incoming WhatsApp notification previews through the system Notification Access toggle. Deleted Message Viewer does not use normal runtime popups for this, never accesses WhatsApp\'s private database, and requests zero internet, contacts, or storage permissions.</string>
+    <string name="setup_status_granted_desc">System access is active. Keep monitoring enabled and WhatsApp previews visible to capture incoming notifications.</string>
+    <string name="setup_status_denied_desc">System access is currently turned off. Tap the button below to open Android Settings, select Deleted Message Viewer, and allow Notification Access.</string>
+    <string name="setup_steps_title">Setup Checklist</string>
+    <string name="setup_step_1_title">1. Enable Notification Access</string>
+    <string name="setup_step_1_desc">Tap \"Enable Notification Access\" below, choose Deleted Message Viewer in Android Settings, and toggle it on.</string>
+    <string name="setup_step_2_title">2. Show WhatsApp Previews</string>
+    <string name="setup_step_2_desc">In WhatsApp Settings → Notifications, keep notifications on and avoid muting chats you want captured.</string>
+    <string name="setup_step_3_title">3. Allow Sensitive Content</string>
+    <string name="setup_step_3_desc">If Android hides notification text on your lock screen or notifications, switch content visibility to show message text.</string>
+    <string name="setup_troubleshooting_title">Troubleshooting</string>
+    <string name="setup_error_open_settings">Could not open Notification Access settings automatically. Open device Settings → Apps → Special app access → Notification access.</string>
+    <string name="setup_open_whatsapp_notif">Open WhatsApp Notification Settings</string>
+    <string name="setup_rebind_warning">Permission is enabled, but the listener service is currently disconnected. Toggle Deleted Message Viewer off and back on inside Notification Access settings to reconnect.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_monitoring">Monitoring</string>
+    <string name="settings_monitoring_toggle">Capture Incoming Notifications</string>
+    <string name="settings_monitoring_toggle_desc">Pause or resume saving new WhatsApp notifications locally</string>
+    <string name="settings_section_packages">Supported Packages</string>
+    <string name="settings_whatsapp_title">WhatsApp</string>
+    <string name="settings_whatsapp_business_title">WhatsApp Business</string>
+    <string name="settings_installed">Installed</string>
+    <string name="settings_not_installed">Not installed</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_section_data">Storage &amp; Privacy</string>
+    <string name="settings_storage_summary">Room SQLite database stored solely on this device. Automatically retains the latest 1,000 captured notifications.</string>
+    <string name="settings_clear_history_title">Clear Saved History</string>
+    <string name="settings_clear_history_desc">Delete all locally saved notification entries</string>
+    <string name="settings_section_privacy">Privacy Guarantee</string>
+    <string name="settings_privacy_items">• No cloud server or remote database\n• No Firebase, analytics, or ads\n• No INTERNET permission requested\n• No contacts or storage permissions\n• Cloud backup disabled for app database</string>
+    <string name="settings_section_limitations">Important Limitations</string>
+    <string name="settings_limitations_body">• Messages that never generated a visible notification cannot be recovered.\n• Messages arriving before access was granted are unavailable.\n• Android does not expose a guaranteed Delete for Everyone event, and notification dismissal does not always mean a message was deleted.</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_about_version">Version</string>
+    <string name="settings_about_package">Package</string>
+    <string name="settings_about_storage">Storage</string>
+    <string name="settings_about_storage_value">On-Device Only (Room)</string>
+</resources>
